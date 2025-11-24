@@ -1,0 +1,21 @@
+[tool.poetry]
+name = "clique-percolation"
+version = "0.1.0"
+description = ""
+authors = ["Arjun Singh <arjuns.mca25@cs.du.ac.in>"]
+readme = "README.md"
+packages = [{include = "clique_percolation"}]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+matplotlib = "^3.10.7"
+networkx = "^3.5"
+streamlit = "^1.51.0"
+pyqt6 = "^6.10.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^9.0.1"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

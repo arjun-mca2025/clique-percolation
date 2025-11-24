@@ -1,0 +1,11 @@
+# Ignore the VSCode configuration
+.vscode
+
+# Ignore the dataset files
+data/
+
+# Ignore Python cache
+__pycache__
+
+# Ignore Pytest cache
+.pytest_cache
